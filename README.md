@@ -12,3 +12,7 @@ This project serves as a foundation for a more comprehensive stock tracking appl
 
 https://github.com/user-attachments/assets/245e5911-b0fb-45ae-af4c-b4980c955a63
 
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
